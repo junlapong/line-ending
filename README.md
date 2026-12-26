@@ -1,6 +1,11 @@
 # line-ending
 
 ```bash
+# macos
+brew install dos2unix
+```
+
+```bash
 $ file unix.txt
 unix.txt: ASCII text
 
